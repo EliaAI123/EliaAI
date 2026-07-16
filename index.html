@@ -1,35 +1,141 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elia AI</title>
-    <link rel="stylesheet" href="style.css">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Elia AI</title>
+
+<meta name="description" content="Elia AI - Personal Artificial Intelligence">
+
+<link rel="icon" href="logo.png">
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+
 </head>
+
 
 <body>
 
-<div class="container">
 
-    <header>
-        <h1>🤖 Elia AI</h1>
-        <p>هوش مصنوعی شخصی شما</p>
-    </header>
+<div class="background"></div>
 
-    <div id="chat-box">
-        <div class="message ai">
-            سلام! من Elia AI هستم. چطور می‌توانم کمک کنم؟
-        </div>
-    </div>
 
-    <div class="input-area">
-        <input id="user-input" type="text" placeholder="پیام خود را بنویسید...">
-        <button onclick="sendMessage()">ارسال</button>
-    </div>
+<!-- Menu -->
+
+<button class="menu-btn">
+☰
+</button>
+
+
+<nav class="menu">
+
+<h2>
+🤖 Elia AI
+</h2>
+
+
+<a>
+🏠 Chat
+</a>
+
+<a>
+🧠 Memory
+</a>
+
+<a>
+📚 Knowledge
+</a>
+
+<a>
+⚙ Settings
+</a>
+
+
+</nav>
+
+
+
+<!-- Header -->
+
+<header>
+
+
+<div class="logo">
+
+E
 
 </div>
 
+
+<h1>
+Elia AI
+</h1>
+
+
+<p>
+Your Personal Artificial Intelligence
+</p>
+
+
+</header>
+
+
+
+<!-- Chat -->
+
+
+<main class="chat-container">
+
+
+<div class="chat-box" id="chat">
+
+
+<div class="ai-message">
+
+سلام 👋
+
+من Elia AI هستم.
+چطور می‌توانم کمکت کنم؟
+
+</div>
+
+
+</div>
+
+
+
+<div class="input-box">
+
+
+<input 
+id="message"
+placeholder="پیام خود را بنویسید..."
+>
+
+
+<button onclick="send()">
+
+➤
+
+</button>
+
+
+</div>
+
+
+
+</main>
+
+
+
 <script src="script.js"></script>
 
+
 </body>
+
 </html>
